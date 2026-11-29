@@ -1,0 +1,9 @@
+{
+  "simulation": "TwinForge engine, fixed 0.25 s timestep",
+  "duration_s": 300,
+  "seeds": [17, 42, 81],
+  "scenarios": ["normal", "fault-no-control", "fault-control", "preventive"],
+  "fault": {"type": "overheat", "machine_id": "cnc", "scheduled_at_s": 60},
+  "parameters": {"arrival_rate_per_s": 0.2, "conveyor_speed": 1, "auto_stop_temperature_C": 78, "recovery_temperature_C": 60},
+  "generated_by": "node --experimental-strip-types scripts/run-experiments.mjs"
+}

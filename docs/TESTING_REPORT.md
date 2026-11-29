@@ -1,0 +1,3 @@
+# Testing report
+
+Verified on Windows with Node 24.14.0/npm 11.12.1: `npm run lint` passed, `npm run typecheck` passed, `npm run test` passed (1 file, 4 tests), and `npm run build` passed. Build output warns that the main JavaScript bundle is about 1.44 MB minified. The experiment engine was also smoke-checked directly through Node TypeScript stripping and its 12-run results are saved in `results/`. Playwright is defined, but `npm run test:e2e` could not complete: the sandbox rejects local socket access and the bundled browser download failed because DNS/network access to `cdn.playwright.dev` is unavailable. The desktop browser likewise could not reach localhost, so screenshot capture remains unavailable in this environment.
