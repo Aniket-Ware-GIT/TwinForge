@@ -43,3 +43,11 @@ Thermal, vibration, wear, quality and power models are illustrative and uncalibr
 ## GitHub Pages
 
 Push to `main`; Actions builds the repository subpath and deploys Pages. Set Pages source to GitHub Actions. After creating an empty remote repository, run: `git init -b main`, `git add .`, `git commit -m "Build TwinForge digital twin simulator"`, `git remote add origin https://github.com/USERNAME/TwinForge.git`, then `git push -u origin main`. Replace `USERNAME`. Nothing is pushed by this setup. MIT license.
+
+## Application Demonstration
+
+The following screen recordings demonstrate the working
+TwinForge application.
+
+- [Demo Part 1](demo/TwinForge-Demo-Part-1.mp4)
+- [Demo Part 2](demo/TwinForge-Demo-Part-2.mp4)
